@@ -1,4 +1,4 @@
-/* #ifndef UTILISATEUR_H
+#ifndef UTILISATEUR_H
 #define UTILISATEUR_H
 
 
@@ -18,12 +18,13 @@ class Utilisateur{
     Utilisateur(const string& nom);
     Utilisateur& operator+=(const string& ami);
    
-    void AjouterPublication(const Publication& publication);
+    void ajouterPublication(const Publication& publication);
 
     friend ostream& operator<<(ostream &os,const Utilisateur &u);
 
-    void getNom();
+ 
+    const string& getNom() const;
 
 };
 
-#endif */
+#endif 
