@@ -30,6 +30,23 @@ using namespace std ;
     }
 
 
-    
-/* friend ostream& operator<<(ostream &os,const Utilisateur &u);
- */ 
+
+   ostream& operator<<(ostream &os,const Utilisateur &u){
+        
+  os<<"le nom est : "<<u.nom<<endl;
+
+        os<<"les amis sont :"<<endl;
+        for(int i=0 ;i<(int)u.amis.size();i++){
+          os<<"-->"<< u.amis[i]<<endl;
+        } 
+        
+        os<< " les publications : "<<endl;
+
+        for(int x=0 ;x<(int)u.publications.size();x++){
+          os<<"-->"<< u.publications[x]<<endl;
+        } 
+
+
+          return os ; 
+ }
+ 
