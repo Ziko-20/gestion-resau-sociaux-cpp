@@ -25,6 +25,8 @@ class Utilisateur{
  
     const string& getNom() const;
 
+    const int getNbrAmis()const;
+
 };
 
 #endif 

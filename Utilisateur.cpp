@@ -50,3 +50,9 @@ using namespace std ;
           return os ; 
  }
  
+
+    const int Utilisateur::getNbrAmis()const{
+
+      return amis.size();
+
+    }
