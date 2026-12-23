@@ -12,7 +12,7 @@ UtilisateurPremium::UtilisateurPremium(const string& nom, int maxAmis):Utilisate
 
     bool UtilisateurPremium::peutAjouterAmi() const{
 
-       return  getNbrAmis() >= this->maxAmis ;
+       return  getNbrAmis() < this->maxAmis ;
 
     }
 
@@ -28,5 +28,6 @@ UtilisateurPremium::UtilisateurPremium(const string& nom, int maxAmis):Utilisate
     }
    std::ostream& operator<<(ostream& os, const UtilisateurPremium& u){
     os<<"le nombre maximum des amis est : "<<u.maxAmis<<endl;
+    return os ;
     
    }

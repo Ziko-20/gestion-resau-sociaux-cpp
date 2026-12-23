@@ -44,9 +44,9 @@ using namespace std ;
 
         for(int x=0 ;x<(int)u.publications.size();x++){
           os<<"-->"<< u.publications[x]<<endl;
-        } 
+         } 
 
-
+        
           return os ; 
  }
  
