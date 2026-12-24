@@ -9,14 +9,15 @@
 using namespace std ;
 
 class Utilisateur{
-    protected:
+    private:
     string nom ;
     vector <string> amis ;
     vector <Publication> publications ;
 
     public:
     Utilisateur(const string& nom);
-    Utilisateur& operator+=(const string& ami);
+    virtual Utilisateur& operator+=(const string& ami);
+    
    
     void ajouterPublication(const Publication& publication);
 
@@ -25,7 +26,7 @@ class Utilisateur{
  
     const string& getNom() const;
 
-    const int getNbrAmis()const;
+     int getNbrAmis()const;
 
 };
 

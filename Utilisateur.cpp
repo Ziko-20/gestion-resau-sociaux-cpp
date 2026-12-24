@@ -10,7 +10,7 @@ using namespace std ;
     }
 
     Utilisateur& Utilisateur::operator+=(const string& ami) {
-      for(int i=0;i<amis.size();i++){
+      for(int i=0;i<(int)amis.size();i++){
         if(amis[i]==ami){
           return *this;
         }
@@ -51,7 +51,7 @@ using namespace std ;
  }
  
 
-    const int Utilisateur::getNbrAmis()const{
+     int Utilisateur::getNbrAmis()const{
 
       return amis.size();
 

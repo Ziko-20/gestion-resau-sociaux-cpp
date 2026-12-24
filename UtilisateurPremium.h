@@ -18,6 +18,7 @@ class UtilisateurPremium :public Utilisateur {
     UtilisateurPremium(const string& nom, int maxAmis);
     bool peutAjouterAmi() const;
     void ajouterAmiPremium(const string& ami);
+    Utilisateur& operator+=(const string& ami);
     friend ostream& operator<<(ostream& os, const UtilisateurPremium& u);
 
 

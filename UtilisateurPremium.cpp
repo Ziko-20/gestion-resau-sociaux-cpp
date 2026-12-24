@@ -27,7 +27,13 @@ UtilisateurPremium::UtilisateurPremium(const string& nom, int maxAmis):Utilisate
         }
     }
    std::ostream& operator<<(ostream& os, const UtilisateurPremium& u){
+     os << (const Utilisateur&)u;
     os<<"le nombre maximum des amis est : "<<u.maxAmis<<endl;
     return os ;
     
    }
+
+   Utilisateur& UtilisateurPremium::operator+=(const string& ami) {
+    ajouterAmiPremium(ami);
+    return *this;
+}

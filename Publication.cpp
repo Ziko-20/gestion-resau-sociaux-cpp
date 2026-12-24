@@ -1,7 +1,7 @@
 
 #include <iostream>
 #include <string>
-#include "Publication.h";
+#include "Publication.h"
 using namespace std;
 
 
@@ -13,7 +13,8 @@ using namespace std;
     }
     ostream& operator<<(ostream& os, const Publication& publication){
         
-        os<<publication.date<<publication.contenu;
+        os<<publication.date<< " : " <<publication.contenu;
+        
 
         return os;
     }
